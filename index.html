@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>كلية الأعمال | شكرًا لتسجيلك</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;600;700&display=swap');
+
+  body {
+    margin: 0;
+    font-family: 'Tajawal', sans-serif;
+    background:
+      linear-gradient(to bottom, rgba(12,33,67,0.96) 0%, rgba(55,91,137,0.88) 70%, rgba(229,237,247,0.15) 100%),
+      url('rr.jpg') center/cover no-repeat;
+    background-attachment: fixed;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 30px;
+  }
+
+  .card {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 30px;
+    border: 1px solid rgba(255,255,255,0.15);
+    box-shadow:
+      inset 0 0 40px rgba(255,255,255,0.1),
+      0 10px 25px rgba(0,0,0,0.2);
+    backdrop-filter: blur(14px);
+    text-align: center;
+    max-width: 650px;
+    width: 100%;
+    padding: 60px 45px 45px;
+    animation: fadeIn 0.8s ease;
+  }
+
+  h1 {
+    color: #ffffff; /* أبيض */
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.6em;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #d8e4f9; /* مثل لون الفقرات */
+    margin-bottom: 1.5em;
+  }
+
+  p {
+    color: #d8e4f9;
+    font-size: 1.05rem;
+    line-height: 1.9;
+    margin-bottom: 1.2em;
+  }
+
+  .highlight {
+    color: #f9dc6b;
+    font-weight: 700;
+  }
+
+  .btn {
+    display: inline-block;
+    background: linear-gradient(90deg, #f8d74b, #f5c83c);
+    color: #001d3a;
+    font-weight: 700;
+    padding: 12px 35px;
+    border-radius: 40px;
+    text-decoration: none;
+    box-shadow: 0 5px 15px rgba(249,218,106,0.4);
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+  }
+
+  .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(249,218,106,0.55);
+  }
+
+  footer {
+    margin-top: 40px;
+    color: #cad8f0;
+    font-size: 0.9rem;
+  }
+
+  .whatsapp-section {
+    margin-top: 35px;
+    color: #e3eeff;
+    font-size: 1rem;
+  }
+
+  .whatsapp-section p {
+    margin-bottom: 10px;
+  }
+
+  .whatsapp-section label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+
+  .whatsapp-section input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    accent-color: #f8dc7c;
+    cursor: pointer;
+  }
+
+  .whatsapp-form {
+    display: none;
+    margin-top: 15px;
+    animation: fadeIn 0.6s ease;
+  }
+
+  .whatsapp-form input[type="tel"] {
+    padding: 12px 20px;
+    width: 70%;
+    max-width: 300px;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    font-family: inherit;
+    font-size: 1rem;
+    text-align: center;
+    color: #333;
+    transition: box-shadow 0.3s;
+  }
+
+  .whatsapp-form input[type="tel"]:focus {
+    box-shadow: 0 0 8px rgba(249,218,106,0.65);
+  }
+
+  #confirmMsg {
+    display: none;
+    color: #f8dc7c;
+    font-weight: 600;
+    margin-top: 10px;
+  }
+
+  @keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+  }
+
+  @media (max-width:600px) {
+    .card {
+      padding: 45px 25px;
+      border-radius: 25px;
+    }
+    h1 { font-size: 1.7rem; }
+    p { font-size: 0.95rem; }
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>شكرًا لانضمامك إلينا 🎉</h1>
+    <h2>في محاضرة <span class="highlight">«9 أسرار للدخول إلى سوق العمل»</span></h2>
+
+    <!-- ← هذا هو الجزء الذي تم تعديله فقط -->
+    <p>يسعدنا انضمامك معنا 🤝       تفاصيل الموعد والتاريخ أُرسلت إلى بريدك الإلكتروني ✉️</p>
+
+    <p><strong>مهم جدًا:</strong> تتأكد من وصولها أو بتلاقيها في
+       <span class="highlight">الرسائل غير المرغوب فيها (Spam)</span> 📩</p>
+
+    <div class="whatsapp-section">
+      <p>تحب نذكّرك عن طريق <span class="highlight">الواتساب؟</span> (موصى به) 📱</p>
+
+      <label>
+        <input type="checkbox" id="remindMe">
+        نعم، ذكرني
+      </label>
+
+      <div class="whatsapp-form" id="whatsappForm">
+        <input type="tel" id="whatsappNumber" placeholder="أدخل رقمك هنا">
+        <button class="btn" id="saveWhatsapp">إرسال</button>
+        <div id="confirmMsg">✅ تم حفظ رقمك لتذكيرك بالموعد</div>
+      </div>
+    </div>
+
+    <br><br>
+    <a href="index.html" class="btn">العودة إلى الصفحة الرئيسية</a>
+
+    <footer>© 2025 كلية الأعمال - جميع الحقوق محفوظة</footer>
+  </div>
+
+  <script>
+    const checkbox = document.getElementById('remindMe');
+    const form = document.getElementById('whatsappForm');
+    const saveBtn = document.getElementById('saveWhatsapp');
+    const input = document.getElementById('whatsappNumber');
+    const msg = document.getElementById('confirmMsg');
+
+    checkbox.addEventListener('change', () => {
+      form.style.display = checkbox.checked ? 'block' : 'none';
+    });
+
+    saveBtn.addEventListener('click', async () => {
+      const num = input.value.trim();
+      if (num.length >= 8) {
+        try {
+          const apiUrl = 'https://your-system.com/api/whatsapp-reminder';
+          const res = await fetch(apiUrl, {
+            method: 'POST',
+            headers: {'Content-Type': 'application/json'},
+            body: JSON.stringify({ phone: num })
+          });
+
+          if (res.ok) {
+            msg.textContent = '✅ تم حفظ رقمك بنجاح وسيتم تذكيرك بالموعد';
+            msg.style.display = 'block';
+            saveBtn.disabled = true;
+            input.disabled = true;
+          } else {
+            alert('⚠️ حدث خطأ أثناء الاتصال بالنظام');
+          }
+        } catch (err) {
+          alert('🚫 تعذر الاتصال بالنظام. تحقق من الشبكة أو السيرفر.');
+          console.log(err);
+        }
+      } else {
+        alert('من فضلك أدخل رقم واتساب صالح.');
+      }
+    });
+  </script>
+</body>
+</html>
